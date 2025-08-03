@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Goal", "Goal\Goal.csproj", "{3815890C-5669-43F3-8722-6A23A16FF562}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Models", "Models\Models.csproj", "{D2AC4DBA-EC44-42C3-B1DF-446DDFE3B1FA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccess", "DataAccess\DataAccess.csproj", "{57047904-5463-4F7F-83E4-256B876F8C6C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3815890C-5669-43F3-8722-6A23A16FF562}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3815890C-5669-43F3-8722-6A23A16FF562}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3815890C-5669-43F3-8722-6A23A16FF562}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3815890C-5669-43F3-8722-6A23A16FF562}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D2AC4DBA-EC44-42C3-B1DF-446DDFE3B1FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2AC4DBA-EC44-42C3-B1DF-446DDFE3B1FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2AC4DBA-EC44-42C3-B1DF-446DDFE3B1FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2AC4DBA-EC44-42C3-B1DF-446DDFE3B1FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57047904-5463-4F7F-83E4-256B876F8C6C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57047904-5463-4F7F-83E4-256B876F8C6C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57047904-5463-4F7F-83E4-256B876F8C6C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57047904-5463-4F7F-83E4-256B876F8C6C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E929782F-8326-4776-96AA-0EF468FBCBFF}
+	EndGlobalSection
+EndGlobal
